@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+            rel="stylesheet"
+        />
+    </head>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        main {
+            min-height: 100vh;
+            background-image: url(./kevin-charit-i3mkTqRkpHc-unsplash.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 100px;
+            z-index: 100;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+        }
+        .logo {
+            font-size: 2em;
+            font-weight: 600;
+            cursor: default;
+        }
+        .logo:hover {
+            transform: scale(1.2);
+        }
+        ul {
+            display: flex;
+        }
+        ul li {
+            position: relative;
+            list-style-type: none;
+            margin-left: 20px;
+            font-size: 1.2em;
+            font-weight: 500;
+        }
+        ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            width: 100%;
+            background: white;
+            height: 2px;
+            bottom: -2px;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: 0.5s;
+        }
+        ul li:hover::before {
+            transform: scaleX(1);
+        }
+        button {
+            font-size: 1.2em;
+            padding: 10px 20px;
+            border: none;
+            outline: none;
+            background: transparent;
+            border: 2px solid white;
+            border-radius: 20px;
+            color: aliceblue;
+            box-shadow: 0 0 10px white;
+        }
+        button:hover {
+            background-color: aliceblue;
+            color: black;
+            transform: scale(1.1);
+        }
+
+        .detail {
+            position: absolute;
+            top: 30%;
+            left: 8%;
+        }
+        h1 {
+            font-size: 2em;
+            font-weight: 500;
+            color: white;
+            line-height: 70px;
+        }
+        h1 span {
+            color: blue;
+            margin-left: 10px;
+        }
+        p {
+            font-size: 20px;
+            width: 600px;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+       
+         .image {
+            width: 40%;
+            position: absolute;
+            right: 20px;
+            bottom: 0;
+        }
+         .image img {
+            width: 100%;
+            height: 100%;
+        }
+        .social-icons {
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            background-color: blue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4em;
+            font-size: 2em;
+            color: aliceblue;
+            height: 70px;
+        }
+        .social-icons i {
+            padding: 5px;
+            transition: 0.3s ease;
+        }
+        .social-icons i:hover {
+            color: brown;
+            transform: scale(1.2);
+            background-color: beige;
+            border-radius: 50%;
+        }
+    </style>
+    <body>
+        <main>
+            <nav class="navbar">
+                <a href="#" class="logo">Logo</a>
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <button class="button" type="submit">Hire me</button>
+            </nav>
+
+            <div class="detail">
+                <h1>Hey I'm <span> CODE_GIDEON</span></h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Praesentium animi velit dolores. Harum maxime, enim quasi
+                    aliquid voluptatem omnis molestiae? Vitae saepe veniam
+                    commodi non eius aperiam laboriosam sed deleniti!
+                </p>
+                <button class="btn" type="submit">DOWNLOAD CV</button>
+            </div>
+
+            <div class="image">
+                <img src="./whatsapp-removebg-preview.png" />
+            </div>
+
+            <footer>
+                <div class="social-icons">
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-facebook-fill"></i>
+                    <i class="ri-twitter-x-line"></i>
+                    <i class="ri-linkedin-fill"></i>
+                </div>
+            </footer>
+        </main>
+    </body>
+</html>
